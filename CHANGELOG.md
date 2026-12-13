@@ -1,5 +1,22 @@
 # Changelog
 
+## v1.26.3 - 2026-12-13
+
+![Docker Hub](https://img.shields.io/docker/pulls/igox/igox/unbound-customized)
+![Image Size](https://img.shields.io/docker/image-size/igox/unbound-customized/latest)
+![Architecture](https://img.shields.io/badge/arch-amd64%20%7C%20arm64-blue)
+
+| Field               | Value |
+|---------------------|-------|
+| Upstream Digest     | `sha256:6145b05bc4a60d53d9b015656bf354b2714bc3919a3378e096255d80fd64d2ba` |
+| Custom Tags         | `latest`, `v1.26.3`, `sha256-6145b05bc4a6` |
+| Docker Hub Image    | `igox/unbound-customized` |
+| GHCR Image          | `ghcr.io/igox/unbound-customized` |
+
+- Updated base image to **alpinelinux/unbound:latest**
+- Upstream Unbound version: **v1.26.3**
+- Custom image includes: `drill` command line tool for DNS queries
+
 ## v1.26.2 - 2026-12-06
 
 ![Docker Hub](https://img.shields.io/docker/pulls/igox/igox/unbound-customized)
